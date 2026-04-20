@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "city": "downtown",
+    "temperature": 32.5,
+    "humidity": 60,
+    "weather_condition": "Sunny",
+    "timestamp": "2026-04-20 10:00:00"
+  },
+  {
+    "id": 2,
+    "city": "industrial zone",
+    "temperature": 35.2,
+    "humidity": 55,
+    "weather_condition": "Hazy",
+    "timestamp": "2026-04-20 10:05:00"
+  },
+  {
+    "id": 3,
+    "city": "residential area",
+    "temperature": 30.8,
+    "humidity": 65,
+    "weather_condition": "Partly Cloudy",
+    "timestamp": "2026-04-20 10:10:00"
+  },
+  {
+    "id": 4,
+    "city": "airport zone",
+    "temperature": 33.1,
+    "humidity": 58,
+    "weather_condition": "Windy",
+    "timestamp": "2026-04-20 10:15:00"
+  },
+  {
+    "id": 5,
+    "city": "waterfront",
+    "temperature": 29.4,
+    "humidity": 72,
+    "weather_condition": "Cloudy",
+    "timestamp": "2026-04-20 10:20:00"
+  }
+]
